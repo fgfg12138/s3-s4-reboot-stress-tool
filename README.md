@@ -1,31 +1,34 @@
 # s3-s4-reboot-stress-tool
 
-Windows 系统 **S3 睡眠 / S4 休眠 / Reboot 重启** 三合一循环压力测试工具（Python + Tkinter）。
+Windows 下用来反复跑 S3（睡眠）、S4（休眠）和 Reboot（重启）的压测小工具，带界面，专门查唤醒或重启后设备掉盘、黄感（驱动异常）和状态变化。
 
-## 主要功能
+## 能跑哪些模式
 
-- **四种测试模式**：仅 S3 / 仅 S4 / 仅 Reboot / 完整循环（S3 → S4 → Reboot 串行），支持单阶段 `0 = 无限循环`。
-- **S3 / S4 阶段**：基于微软 WDK `PwrTest.exe` 执行睡眠/休眠唤醒测试，支持进入前等待、唤醒后恢复、定时唤醒（≥ 30 秒）。
-- **Reboot 阶段**：通过 `shutdown /r` 执行真实重启，配合 `schtasks` 计划任务跨重启自动续跑，支持重启倒计时、开机后等待（默认 15 秒）与两段式状态校验。
-- **设备监控与同名多设备追踪**：
-  - 全设备快照对比（检测丢失、新增、状态变化与异常黄感设备）。
-  - 同名多设备按 `InstanceId`（附带硬盘 `SerialNumber`）展开绑定，汇总区按唯一标识累计统计异常次数。
+- **仅 S3 / 仅 S4**：调微软 `PwrTest.exe` 循环睡眠/休眠并定时唤醒（注意 PwrTest 硬性要求定时唤醒至少 **30 秒**，再短它自己会报错不睡）。
+- **仅 Reboot**：调 `shutdown /r` 真重启，靠 Windows 计划任务（`schtasks`）登录后自动拉起接着跑。
+- **完整循环**：按 `S3 -> S4 -> Reboot` 顺序串行跑完。
+- 单跑某一种模式时，目标次数填 `0` 就是无限循环，手动点停止才停；完整循环里填 `0` 表示跳过那个阶段。
 
-## 准备依赖（PwrTest.exe）
+## 为什么界面里要自己导入设备
 
-因微软版权限制，本仓库**不包含 `pwrtest.exe` 和预编译 `.exe`**。
+如果机器里接了几块同型号的硬盘（比如 8 块一样的东芝盘），设备管理器里名字全一样，直接手写名称程序分不出来哪块掉了。点界面上的 **导入设备**，程序会把同名设备按 `InstanceId` 和硬盘序列号（SN）拆开列出来，跑完会在日志顶部统计每块盘具体掉了几次、是不是同一块在掉。
 
-运行 S3 / S4 测试前，请从微软官方 **Windows Driver Kit (WDK)** 获取 `PwrTest.exe` 并放到 `tools/pwrtest.exe`（或直接在本机安装 WDK，程序会自动搜索标准 WDK 路径）。
+## 运行与打包
 
-## 源码运行
+仓库里**不放 `pwrtest.exe` 和打好的 `.exe`**（微软 WDK 的工具不便直接分发）：
+
+1. 跑 S3 / S4 前，先从装了 **Windows Driver Kit (WDK)** 的电脑里把 `PwrTest.exe` 拷到 `tools/pwrtest.exe`（或者本机装了 WDK 也行，程序会自己找）。
+2. 直接跑源码（需要管理员权限）：
 
 ```cmd
 python s3_s4_reboot.py
 ```
 
-## 自行打包为单文件 .exe
+3. 自己打成单文件 `.exe`：
 
 ```cmd
 pip install pyinstaller
 pyinstaller --noconfirm s3_s4_reboot.spec
 ```
+
+日志和断点状态会直接生成在程序同级的 `Logs/` 和 `s3_s4_reboot_state.json` 里。
