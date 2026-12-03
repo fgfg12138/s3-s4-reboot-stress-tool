@@ -15,9 +15,9 @@ Windows 下用来反复跑 S3（睡眠）、S4（休眠）和 Reboot（重启）
 
 ## 运行与打包
 
-仓库里**不放 `pwrtest.exe` 和打好的 `.exe`**（微软 WDK 的工具不便直接分发）：
+仓库里**不放 `pwrtest.exe` 和打好的 `.exe`**：
 
-1. 跑 S3 / S4 前，先从装了 **Windows Driver Kit (WDK)** 的电脑里把 `PwrTest.exe` 拷到 `tools/pwrtest.exe`（或者本机装了 WDK 也行，程序会自己找）。
+1. 跑 S3 / S4 前，先从微软官方安装 **Windows Driver Kit (WDK)**（或从已装 WDK 的机器拷一份 `PwrTest.exe`）放到 `tools/pwrtest.exe`；本机如果已经装了 WDK，程序也会自己找。
 2. 直接跑源码（需要管理员权限）：
 
 ```cmd
