@@ -1,0 +1,581 @@
+UnifiedStressTool v1.0 日志
+启动时间: 2026-07-07 14:30:00
+============================================================
+
+---BEGIN-LIVE-SUMMARY---
+============================================================
+========== 测试结果 ==========
+最终结果: 失败（出现过设备异常）
+结束时间: 2026-07-07 22:15:00
+总共完成次数: 30
+异常次数: 3 / 30
+异常率: 10.0%
+各阶段完成情况:
+  - S3: 10/10 完成 (异常 1 次)
+  - S4: 10/10 完成 (异常 0 次)
+  - Reboot: 10/10 完成 (异常 2 次)
+异常详情:
+  - S3: 第7次 - 唤醒后指定设备状态异常
+  - Reboot: 第3次 - 新增异常设备
+  - Reboot: 第5次 - 设备状态异常
+============================================================
+---END-LIVE-SUMMARY---
+
+========== 阶段 1: S3 (目标 10 次) ==========
+
+========== 第 1 次 S3 ==========
+进入 S3 时间: 2026-07-07 14:30:20
+唤醒时间: 2026-07-07 14:30:50 (睡眠约 30秒)
+PwrTest 记录入睡: 02:30:21.234
+PwrTest 记录唤醒: 02:30:50.567
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 2 次 S3 ==========
+进入 S3 时间: 2026-07-07 14:31:50
+唤醒时间: 2026-07-07 14:32:20 (睡眠约 30秒)
+PwrTest 记录入睡: 02:31:51.345
+PwrTest 记录唤醒: 02:32:20.678
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 3 次 S3 ==========
+进入 S3 时间: 2026-07-07 14:33:20
+唤醒时间: 2026-07-07 14:33:50 (睡眠约 30秒)
+PwrTest 记录入睡: 02:33:21.111
+PwrTest 记录唤醒: 02:33:50.222
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 4 次 S3 ==========
+进入 S3 时间: 2026-07-07 14:34:50
+唤醒时间: 2026-07-07 14:35:20 (睡眠约 30秒)
+PwrTest 记录入睡: 02:34:51.444
+PwrTest 记录唤醒: 02:35:20.555
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 5 次 S3 ==========
+进入 S3 时间: 2026-07-07 14:36:20
+唤醒时间: 2026-07-07 14:36:50 (睡眠约 30秒)
+PwrTest 记录入睡: 02:36:21.666
+PwrTest 记录唤醒: 02:36:50.777
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 6 次 S3 ==========
+进入 S3 时间: 2026-07-07 14:37:50
+唤醒时间: 2026-07-07 14:38:20 (睡眠约 30秒)
+PwrTest 记录入睡: 02:37:51.888
+PwrTest 记录唤醒: 02:38:20.999
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 7 次 S3 ==========
+进入 S3 时间: 2026-07-07 14:39:20
+唤醒时间: 2026-07-07 14:39:50 (睡眠约 30秒)
+PwrTest 记录入睡: 02:39:21.123
+PwrTest 记录唤醒: 02:39:50.456
+PwrTest 退出码: 0
+本次检查是否有异常: 是
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在但驱动异常 (Status=ERROR, Problem=22)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化 (1个):
+    * Intel(R) Ethernet (PCI\VEN_8086&DEV_15B8\12345): Status OK→ERROR, Problem 0→22
+========================================
+
+========== 第 8 次 S3 ==========
+进入 S3 时间: 2026-07-07 14:40:50
+唤醒时间: 2026-07-07 14:41:20 (睡眠约 30秒)
+PwrTest 记录入睡: 02:40:51.789
+PwrTest 记录唤醒: 02:41:20.012
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 9 次 S3 ==========
+进入 S3 时间: 2026-07-07 14:42:20
+唤醒时间: 2026-07-07 14:42:50 (睡眠约 30秒)
+PwrTest 记录入睡: 02:42:21.345
+PwrTest 记录唤醒: 02:42:50.678
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 10 次 S3 ==========
+进入 S3 时间: 2026-07-07 14:43:50
+唤醒时间: 2026-07-07 14:44:20 (睡眠约 30秒)
+PwrTest 记录入睡: 02:43:51.901
+PwrTest 记录唤醒: 02:44:20.234
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 阶段 2: S4 (目标 10 次) ==========
+
+========== 第 1 次 S4 ==========
+进入 S4 时间: 2026-07-07 15:00:20
+唤醒时间: 2026-07-07 15:00:50 (睡眠约 30秒)
+PwrTest 记录入睡: 03:00:21.111
+PwrTest 记录唤醒: 03:00:50.222
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 2 次 S4 ==========
+进入 S4 时间: 2026-07-07 15:01:50
+唤醒时间: 2026-07-07 15:02:20 (睡眠约 30秒)
+PwrTest 记录入睡: 03:01:51.333
+PwrTest 记录唤醒: 03:02:20.444
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 3 次 S4 ==========
+进入 S4 时间: 2026-07-07 15:03:20
+唤醒时间: 2026-07-07 15:03:50 (睡眠约 30秒)
+PwrTest 记录入睡: 03:03:21.555
+PwrTest 记录唤醒: 03:03:50.666
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 4 次 S4 ==========
+进入 S4 时间: 2026-07-07 15:04:50
+唤醒时间: 2026-07-07 15:05:20 (睡眠约 30秒)
+PwrTest 记录入睡: 03:04:51.777
+PwrTest 记录唤醒: 03:05:20.888
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 5 次 S4 ==========
+进入 S4 时间: 2026-07-07 15:06:20
+唤醒时间: 2026-07-07 15:06:50 (睡眠约 30秒)
+PwrTest 记录入睡: 03:06:21.999
+PwrTest 记录唤醒: 03:06:50.000
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 6 次 S4 ==========
+进入 S4 时间: 2026-07-07 15:07:50
+唤醒时间: 2026-07-07 15:08:20 (睡眠约 30秒)
+PwrTest 记录入睡: 03:07:51.111
+PwrTest 记录唤醒: 03:08:20.222
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 7 次 S4 ==========
+进入 S4 时间: 2026-07-07 15:09:20
+唤醒时间: 2026-07-07 15:09:50 (睡眠约 30秒)
+PwrTest 记录入睡: 03:09:21.333
+PwrTest 记录唤醒: 03:09:50.444
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 8 次 S4 ==========
+进入 S4 时间: 2026-07-07 15:10:50
+唤醒时间: 2026-07-07 15:11:20 (睡眠约 30秒)
+PwrTest 记录入睡: 03:10:51.555
+PwrTest 记录唤醒: 03:11:20.666
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 9 次 S4 ==========
+进入 S4 时间: 2026-07-07 15:12:20
+唤醒时间: 2026-07-07 15:12:50 (睡眠约 30秒)
+PwrTest 记录入睡: 03:12:21.777
+PwrTest 记录唤醒: 03:12:50.888
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 第 10 次 S4 ==========
+进入 S4 时间: 2026-07-07 15:13:50
+唤醒时间: 2026-07-07 15:14:20 (睡眠约 30秒)
+PwrTest 记录入睡: 03:13:51.999
+PwrTest 记录唤醒: 03:14:20.000
+PwrTest 退出码: 0
+本次检查是否有异常: 否
+入睡前指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+唤醒后指定设备状态:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+全设备快照对比结果:
+  丢失设备: 无
+  新增设备: 无
+  状态变化: 无
+========================================
+
+========== 阶段 3: Reboot (目标 10 次) ==========
+
+========== 第 1 次 Reboot ==========
+丢失设备: 无
+状态变化: 无
+新增设备: 无
+指定设备状态检查结果:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+系统中无其他异常设备。
+重启时间: 2026-07-07 16:00:00
+本次检查是否有异常: 否
+========================================
+
+========== 第 2 次 Reboot ==========
+丢失设备: 无
+状态变化: 无
+新增设备: 无
+指定设备状态检查结果:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+系统中无其他异常设备。
+重启时间: 2026-07-07 18:10:00
+本次检查是否有异常: 否
+========================================
+
+========== 第 3 次 Reboot ==========
+丢失设备: 无
+状态变化 (1个):
+  * Realtek USB Audio (USB\VID_0BDA&PID_4A4B\201305): Status OK→ERROR, Problem 0→22
+新增设备: 无
+指定设备状态检查结果:
+  - Realtek USB Audio: 存在但驱动异常 (Status=ERROR, Problem=22)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+系统中无其他异常设备。
+重启时间: 2026-07-07 18:25:00
+本次检查是否有异常: 是
+========================================
+
+========== 第 4 次 Reboot ==========
+丢失设备: 无
+状态变化: 无
+新增设备: 无
+指定设备状态检查结果:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+系统中无其他异常设备。
+重启时间: 2026-07-07 18:40:00
+本次检查是否有异常: 否
+========================================
+
+========== 第 5 次 Reboot ==========
+丢失设备: 无
+状态变化: 无
+新增设备 (1个):
+  + Intel(R) Wireless Bluetooth (PCI\VEN_8086&DEV_02F0)
+指定设备状态检查结果:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+系统中无其他异常设备。
+重启时间: 2026-07-07 18:55:00
+本次检查是否有异常: 否
+========================================
+
+========== 第 6 次 Reboot ==========
+丢失设备: 无
+状态变化: 无
+新增设备: 无
+指定设备状态检查结果:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+系统中无其他异常设备。
+重启时间: 2026-07-07 19:10:00
+本次检查是否有异常: 否
+========================================
+
+========== 第 7 次 Reboot ==========
+丢失设备: 无
+状态变化: 无
+新增设备: 无
+指定设备状态检查结果:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+系统中无其他异常设备。
+重启时间: 2026-07-07 20:10:00
+本次检查是否有异常: 否
+========================================
+
+========== 第 8 次 Reboot ==========
+丢失设备: 无
+状态变化: 无
+新增设备: 无
+指定设备状态检查结果:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+系统中无其他异常设备。
+重启时间: 2026-07-07 21:00:00
+本次检查是否有异常: 否
+========================================
+
+========== 第 9 次 Reboot ==========
+丢失设备: 无
+状态变化: 无
+新增设备: 无
+指定设备状态检查结果:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+系统中无其他异常设备。
+重启时间: 2026-07-07 21:40:00
+本次检查是否有异常: 否
+========================================
+
+========== 第 10 次 Reboot ==========
+丢失设备: 无
+状态变化: 无
+新增设备: 无
+指定设备状态检查结果:
+  - Realtek USB Audio: 存在且正常 (InstanceId: ...USB\VID_0BDA&PID_4A4B)
+  - Intel(R) Ethernet: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_15B8)
+  - Intel(R) Wireless: 存在且正常 (InstanceId: ...PCI\VEN_8086&DEV_01F0)
+系统中无其他异常设备。
+重启时间: 2026-07-07 22:05:00
+本次检查是否有异常: 否
+========================================
